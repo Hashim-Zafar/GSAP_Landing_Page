@@ -7,6 +7,8 @@ import Pricing from "./components/Pricing";
 import { useRef } from "react";
 import BentoGird from "./components/BentoGrid";
 import Art from "./components/Art";
+import Slider from "./components/Slider";
+import Contacts from "./components/Contacts";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 const App = () => {
@@ -17,6 +19,8 @@ const App = () => {
       <Pricing />
       <BentoGird />
       <Art />
+      <Slider />
+      <Contacts />
     </main>
   );
 };

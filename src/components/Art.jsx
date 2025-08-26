@@ -25,10 +25,13 @@ function Art() {
       })
       .to(".masked-img", {
         scale: 1.3,
-        maskPosition: "center",
-        maskSize: "300%",
+        css: {
+          maskPosition: "center",
+          maskSize: "400%",
+        },
         duration: 1,
         ease: "power1.inOut",
+        borderRadius: "2rem",
       })
       .to("#masked-content", {
         opacity: 1,
@@ -54,7 +57,7 @@ function Art() {
 
           <div className="cocktail-img">
             <img
-              className="abs-center masked-img size-full object-contain"
+              className=" abs-center masked-img size-full object-contain"
               src="images/under-img.jpg"
               alt="UnderImg"
             />

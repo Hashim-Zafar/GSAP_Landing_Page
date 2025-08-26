@@ -57,6 +57,11 @@ body {
   mask-repeat: no-repeat;
   mask-position: center;
   mask-size: 50%;
+
+  -webkit-mask-image: url(/images/mask-img.png);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: 100%;
 }
 
 @layer components {
@@ -232,7 +237,7 @@ body {
       @apply font-modern-negra text-[#505050] text-9xl md:text-[330px] tracking-[-2%] text-center;
     }
     .cocktail-img {
-      @apply md:w-[60vw] w-full h-[50vh] md:h-[70vh] absolute max-sm:top-[15%] max-sm:left-[50%] md:-translate-y-1/2 md:translate-x-[70%];
+      @apply md:w-[60vw] w-full  h-[50vh] md:h-[70vh] absolute max-sm:top-[15%] max-sm:left-[50%] md:-translate-y-1/2 md:translate-x-[70%];
     }
     .masked-container {
       h2 {
@@ -248,6 +253,76 @@ body {
           @apply text-lg text-center;
         }
       }
+    }
+  }
+
+  #slider {
+    @apply relative min-h-dvh w-full radial-gradient md:mt-20 mt-0 py-20 2xl:px-5 px-0;
+
+    .menu-nav {
+      @apply flex items-center justify-center flex-row gap-10 md:gap-20 relative md:max-w-6xl mx-auto;
+    }
+
+    .nav-btn {
+      @apply border-b text-xl md:text-3xl font-modern-negra text-nowrap cursor-pointer;
+    }
+
+    .drink-image {
+      @apply flex-center mt-10;
+    }
+    .drink-name {
+      @apply md:flex md:flex-col gap-1  absolute md:w-[201px] md:h-[126px] md:bottom-16 bottom-0 left-33 md:left-30;
+
+      p {
+        @apply hidden md:block md:font-serif md:text-sm;
+      }
+
+      h3 {
+        @apply font-modern-negra text-[50px] text-[#E7D393] leading-none;
+      }
+    }
+
+    .drink-description {
+      @apply hidden md:flex md:flex-col md:gap-2 md:w-[440px] md:h-[122px] md:absolute md:bottom-35 md:right-17;
+
+      h3 {
+        @apply font-modern-negra md:text-5xl tracking-[114.99999999999999%];
+      }
+      p {
+        @apply font-serif text-[18px] text-[#EFEFEF] leading-[30px];
+      }
+    }
+  }
+
+  #contact {
+    @apply relative md:mt-20 mt-0 px-4 text-center w-full overflow-hidden radial-gradient;
+
+    #f-left-leaf {
+      @apply absolute bottom-0 left-0 pointer-events-none lg:w-fit w-1/3;
+    }
+
+    #f-right-leaf {
+      @apply absolute top-0 right-0 pointer-events-none hidden lg:block;
+    }
+
+    .content {
+      @apply container mx-auto lg:py-14 2xl:py-32 py-16 flex flex-col justify-between gap-10 min-h-dvh;
+
+      h2 {
+        @apply lg:text-6xl 2xl:text-8xl text-5xl font-modern-negra md:translate-y-0 translate-y-5;
+      }
+
+      h3 {
+        @apply uppercase xl:text-base 2xl:text-lg text-base mb-2;
+      }
+
+      p {
+        @apply lg:text-2xl 2xl:text-3xl text-sm;
+      }
+    }
+
+    .drink-img {
+      @apply absolute bottom-0 right-0 lg:w-96 w-1/3 pointer-events-none;
     }
   }
 }
